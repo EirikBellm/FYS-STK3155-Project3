@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "seed": 2026,
+  "publications": 1419,
+  "held_out_publications": 284,
+  "development_publications": 1135,
+  "selection": "Sort retained publication IDs, shuffle with NumPy default_rng(seed), reserve the first ceil(0.2 * n).",
+  "selected_group_ids_sha256": "b2ddbd78e3d458c6d30de6f773cf0a4e57b34b496995108a0b4b74a10e729ff8",
+  "sources": {
+    "Code/alpub_v2_feasibility.py": "e9a5ee0f186bad29f82f183e16a29fa062bb4eddcb35e5f3330e480e9b5e22e5",
+    "results/alpub_v2/audit.json": "29b4cf94a691fb5118e0f2e808a883a6b70caafd0f478825b01b3e467bfbd4a0",
+    "results/classification_part_e/reconstructed_manifest.csv": "1bf88d58671057c28d6c1855e5b34ad396b0483e1230a3870362f285fc5919a9"
+  }
+}

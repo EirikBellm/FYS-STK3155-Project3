@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "source": "Project 2 frozen logistic checkpoint",
+  "split": "existing AL-PUB v2 reserved_test publications",
+  "images": 46723,
+  "classes": 24,
+  "max_absolute_probability_difference": {
+    "project2": 0.0,
+    "t3": 0.0
+  },
+  "comparison_tolerance": {
+    "atol": 2e-12,
+    "rtol": 2e-11
+  },
+  "ordered_manifest_fields_checked": [
+    "path",
+    "label",
+    "document"
+  ],
+  "class_order_checked_against": "Project 2 trainer and class_mapping.json",
+  "identical_predicted_labels": true,
+  "sha256": {
+    "project2_manifest": "1bf88d58671057c28d6c1855e5b34ad396b0483e1230a3870362f285fc5919a9",
+    "project2_freeze": "1813653e5f32846a475d110d55e15be2d2f7c865b31abe2edba3072541253e1b",
+    "project2_class_mapping": "ced77bc3a8ab0ef49417945181e7d6acd36f28d35e15c853c2f9df456bda6558",
+    "project2_checkpoint": "f8a87a2fa9a6fef8fee2d1c7518a63961f5e50bee6f325df30f74d3a436db99e",
+    "project2_fit_record": "a76c98caa755eb42a06681b8aa75ad97ecda3c36fd8879d2d856df2c01eb5cfa",
+    "project2_probabilities": "bf6c959f4b9293f8b3a330d733dfe6876b56327cf770ff57f2da0a8192bbd94a",
+    "dataset_zip": "1d18415ed0875e10459c40e04e2a06c8c8c2036cbc78fbc2105f2da30c95da8a",
+    "trainer": "0b8e1169006cbf9e3ce6ea482714f0624c2350abba7cde02c1f2117ac8e619d2",
+    "verifier": "371dc9cb0f7750f763b3f4ca5f4353222203ec27235eec4cadafa9b3207471ff",
+    "accepted_order": "8157f9e529d25ae751a27dd77e59ef433a6fae2656e05509adbb5a966760f680",
+    "accepted_logistic_archive": "94a7cbb80d5c97e9fb72ac93cc047fd028926d3bf0aad1ea5f36626c0dc52e56",
+    "accepted_assessment_manifest": "8f56bd9b6a53a12e7b09579c652968b5d3f40cdd36d4051bab9d74b015f4f66d",
+    "verified_scores": "cbec3a9758aa61a6f373b9bba0672218068847c6af116fed979ae9612bc1a41e",
+    "comparison": "aaddcd1f0d30964ee95280ff33babe9c881e28d4a6fed48a0adfe760c17078e7"
+  }
+}

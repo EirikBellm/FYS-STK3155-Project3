@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "seed": 2026,
+  "classes": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Delta",
+    "Epsilon",
+    "Zeta",
+    "Eta",
+    "Theta",
+    "Iota",
+    "Kappa",
+    "Lambda",
+    "Mu",
+    "Nu",
+    "Xi",
+    "Omicron",
+    "Pi",
+    "Rho",
+    "LunateSigma",
+    "Tau",
+    "Upsilon",
+    "Phi",
+    "Chi",
+    "Psi",
+    "Omega"
+  ],
+  "split_sha256": "1bf88d58671057c28d6c1855e5b34ad396b0483e1230a3870362f285fc5919a9",
+  "verification_sha256": "ba1ca592b479a112cd1a100f38839e1d23593600b6e06afbc86ab3a9296975d2",
+  "search_budget": {
+    "cnn": {
+      "candidates": 2,
+      "folds": 5,
+      "max_epochs_or_iterations": 12,
+      "search_images": 24000,
+      "batch_size": 128
+    },
+    "boosting": {
+      "candidates": 2,
+      "folds": 5,
+      "max_epochs_or_iterations": 80,
+      "search_images": 24000
+    },
+    "ffnn": {
+      "candidates": 12,
+      "folds": 5,
+      "max_epochs_or_iterations": 100,
+      "search_images": 24000,
+      "patience": 10,
+      "monitor": "grouped cross-entropy",
+      "batch_size": 128
+    }
+  },
+  "models": {
+    "cnn": {
+      "checkpoint": "results/cnn.pt",
+      "config": {
+        "lr": 0.001
+      },
+      "epochs": 12,
+      "seconds": 543.9332606247626
+    },
+    "boosting": {
+      "checkpoint": "results/boosting.joblib",
+      "config": {
+        "max_leaf_nodes": 31
+      },
+      "epochs": 80,
+      "seconds": 1527.5694217919372
+    },
+    "ffnn": {
+      "checkpoint": "results/ffnn.npz",
+      "config": {
+        "id": "trial_02",
+        "hidden": [
+          128
+        ],
+        "activation": "relu",
+        "gamma": 0.0006231634700201112,
+        "penalty": "none",
+        "lmbd": 0.0
+      },
+      "epochs": 7,
+      "seconds": 14.8316088328138
+    }
+  },
+  "artifacts": {
+    "results/cnn.pt": "ab214e1867eda7a4aebb6ff9bb42db035f941e89b72aa5c5bd9ea95cafcdc3ac",
+    "results/cnn-search.json": "2ad5680ee16f9ec55756ca3648862be125c9d6d292909fbbc14acec2c7dd67be",
+    "results/boosting.joblib": "a510bd372b69d3aac680d1d885430df04a703c9f5729e832565133076cc12092",
+    "results/boosting-search.json": "a3d01f24f1063f46600e034f917439d7c6222864de124d72295599d6f2d82577",
+    "results/ffnn.npz": "70d66f6d51a9a1a084c1a2ff81ee86a32ee84737c49560934ae4030654a1599d",
+    "results/ffnn-search.json": "669887312c47247347416dc049690a912c95cb49756bab4390e586fdfcf86623"
+  }
+}

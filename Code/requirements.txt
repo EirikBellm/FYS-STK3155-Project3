@@ -1,0 +1,5 @@
+numpy==2.2.6
+scikit-learn==1.9.1
+matplotlib==3.10.7
+ipykernel>=6.30,<8
+nbclient>=0.10,<1

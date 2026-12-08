@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "split": {
+    "status": "passed",
+    "images": 205776,
+    "publications": 1419
+  },
+  "folds": {
+    "status": "passed",
+    "n": 159053,
+    "search_n": 24000,
+    "folds": [
+      {
+        "fold": 0,
+        "fit": 15360,
+        "monitor": 3840,
+        "validation": 4800
+      },
+      {
+        "fold": 1,
+        "fit": 15359,
+        "monitor": 3841,
+        "validation": 4800
+      },
+      {
+        "fold": 2,
+        "fit": 15360,
+        "monitor": 3840,
+        "validation": 4800
+      },
+      {
+        "fold": 3,
+        "fit": 15360,
+        "monitor": 3840,
+        "validation": 4800
+      },
+      {
+        "fold": 4,
+        "fit": 15360,
+        "monitor": 3840,
+        "validation": 4800
+      }
+    ]
+  },
+  "development_inputs": {
+    "report/main.pdf": "5a6e76db7032f0f270de5080d73bfd95bd0653bcf7a93347f9841e0c238e3689",
+    "report/main.tex": "f9cf81f0080ba2ad328c1de3b8a8c243e057cdc6c107c8f016079051e86d4a88",
+    "CODE_AUDIT.md": "f31733e3732b1f2cf9682488856c9bfed07a18fd04517f0787cfd158d81099ab",
+    "audit/reference_audit/README.md": "7b3eea727429087b308154aebe00a41566083145c9c7192902397304599c14bd",
+    "Code/reused_network.py": "770b1d67e5846f20207d397b844b223cd45882d2df2669ed8f7a9cab9657c0f2",
+    "Code/reused_project1.py": "c60efb8b9ed9ad297fa5519734b2186ac83e0389ee6bd5556f3d9c13aa75936d",
+    "Code/part_e_classification.py": "0b8e1169006cbf9e3ce6ea482714f0624c2350abba7cde02c1f2117ac8e619d2",
+    "Code/verify_part_e.py": "83a9b3d84208849e40c0687235ce2cc538ae25b956e1f832ea8a637a45938aeb",
+    "Code/alpub_v2_feasibility.py": "e9a5ee0f186bad29f82f183e16a29fa062bb4eddcb35e5f3330e480e9b5e22e5",
+    "requirements-lock.txt": "69ad43cc388096df9d00003b50603e3cc3abed1400e1679692f27205997b204f",
+    "data/alpub_v2/processed_part_e/development_uint8.npy": "1aa980df4cffc8b1184b940f0b2738d28529cb46e37d8e9e653c6dcb379f3c9e",
+    "results/alpub_v2/audit.json": "29b4cf94a691fb5118e0f2e808a883a6b70caafd0f478825b01b3e467bfbd4a0",
+    "results/classification_part_e/design.json": "8659ecf7321f0e269c28618ce905c4af85fc74a349d6311e8e66179f902aa8da",
+    "results/classification_part_e/reconstructed_manifest.csv": "1bf88d58671057c28d6c1855e5b34ad396b0483e1230a3870362f285fc5919a9",
+    "results/classification_part_e/class_mapping.json": "ced77bc3a8ab0ef49417945181e7d6acd36f28d35e15c853c2f9df456bda6558",
+    "results/classification_part_e/shared_folds.npz": "9a4d0e74b44b8afc1c8c7d46f2ff9de454ad650804810954cfa7a8b460062fab",
+    "results/classification_part_e/search_indices.npy": "158adb94ec881b3389e3e1692c32bcd1bd11cc368b2f50f0d1f3330cbd360730",
+    "results/classification_part_e/frozen_selection.json": "1813653e5f32846a475d110d55e15be2d2f7c865b31abe2edba3072541253e1b",
+    "results/classification_part_e/sampled_configurations.json": "a6358a9930447b78b72e94bbfe31e4d1b42ebf0629968890f808b0e443cbedf9",
+    "results/classification_part_e/verification_cv.json": "1b29512425da62cebba539d907bec052d768acbcd45adccd499eb61e43aa5816"
+  },
+  "cache_fingerprint": "1a3e44af93ddea5df696543b56a94484f6f72920ff5439f1b6f3a337f76f3a32",
+  "membership": "All five fit, monitor and validation partitions checked against archived labels and publication groups",
+  "preprocessing": {
+    "archived_recipe": "white alpha composite, grayscale, per-image autocontrast, aspect-preserving thumbnail within 26x26, center white pad to 28x28, invert /255, flatten",
+    "cache_shape": [
+      159053,
+      784
+    ],
+    "cache_dtype": "uint8",
+    "feature_transform": "1 - uint8 / 255"
+  },
+  "ffnn": {
+    "source_authentication": "Historical digest differs, so predictions were not reused",
+    "architecture": "Archived hidden layers and activations; 784 inputs, 24 softmax outputs",
+    "objective": "Multiclass cross-entropy with recorded weight penalty",
+    "training": "Current Project 2 manual Adam trainer, 12 archived configurations, grouped cross-entropy monitoring",
+    "selection": "highest mean outer validation macro-F1, 24 fixed classes",
+    "final_budget": "ceil(median(best_epoch * fit_rows) / 159053), at least one full-development epoch"
+  }
+}

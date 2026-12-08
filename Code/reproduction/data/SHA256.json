@@ -1,0 +1,17 @@
+{
+  "assessment-order.npz": "8157f9e529d25ae751a27dd77e59ef433a6fae2656e05509adbb5a966760f680",
+  "boosting-predictions.npz": "99c64a48ed154f2d15bb570dbfcab6b400b5e677011335cc37b8264f34751219",
+  "cnn-predictions.npz": "4ce91caa4222ceb0f7ffe3699f2234cd8c7df204d3e2f01e05bfba3136497c7d",
+  "development-examples.npz": "0da5f0ca5f19ed1e86607b7ec40ebdb307e8edd465b335304726a6ad9d3e3dd2",
+  "development-verification.json": "ba1ca592b479a112cd1a100f38839e1d23593600b6e06afbc86ab3a9296975d2",
+  "diagnostics.npz": "ce69d203adec9574ae8effc660ef6cbbe5d5a43d06c7fe28632e9f1c4e9e862c",
+  "evaluation.json": "788b5948282a72148b49c52266d1306e2c814bdbfe7aedd43d3e51ca8610fb27",
+  "ffnn-predictions.npz": "f33b1db06f99980e4ff16f0896e1a48703de70a18c65d7ceee60a8f178d25a46",
+  "frozen-selection.json": "a4225866926f1020163a4f97bb5007fd195559177181426ad3903ad97614eeaa",
+  "gradient_checks.csv": "3a0478ef04a8606331f289de0c49bb334bb02670e32f37d1fe5b4bf8fe2860c6",
+  "logistic-verification.json": "f5bc34f7608f5e1d9ecfdfa24e1d1b86ab45d5a9382e2ac7abbe8f9426f69dba",
+  "logistic_historical-predictions.npz": "94a7cbb80d5c97e9fb72ac93cc047fd028926d3bf0aad1ea5f36626c0dc52e56",
+  "project2-gradient-verification.json": "220415c42174578beb5f15cf2da464ba64bedd7c592e3420bca710a845f13c99",
+  "search-results.json": "ac5c70faf74f1b62c8c190d9eadb6bccbef782962f499c30c326818ae01744f2",
+  "split-provenance.json": "a47d21313948f22ac486013c2750772f5c821fb86ec8d389e7b215243ab8084e"
+}
